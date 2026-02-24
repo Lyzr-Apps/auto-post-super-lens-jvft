@@ -1,0 +1,26 @@
+{
+  "agent_name": "Script Writer Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "titles": {
+      "type": "array",
+      "items": {
+        "text": "string",
+        "style": "string"
+      }
+    },
+    "script": {
+      "opening": "string",
+      "body": "string",
+      "closing": "string"
+    },
+    "description": "string",
+    "tags": {
+      "type": "array",
+      "items": "string"
+    },
+    "estimated_duration": "string"
+  }
+}

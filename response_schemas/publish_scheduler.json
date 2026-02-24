@@ -1,0 +1,21 @@
+{
+  "agent_name": "Publish Scheduler Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "final_title": "string",
+    "formatted_script": "string",
+    "publish_description": "string",
+    "final_tags": {
+      "type": "array",
+      "items": "string"
+    },
+    "checklist": {
+      "type": "array",
+      "items": "string"
+    },
+    "content_summary": "string",
+    "publish_status": "string"
+  }
+}

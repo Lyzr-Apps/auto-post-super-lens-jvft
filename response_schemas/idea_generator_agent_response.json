@@ -1,0 +1,32 @@
+{
+  "agent_name": "Idea Generator Agent",
+  "agent_id": "699d4f6141645707cdaec53e",
+  "description": "Generates 5-8 video content ideas based on user's content domain, target audience, and current trending topics using web search capabilities",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "ideas": [
+      {
+        "title": "string",
+        "angle": "string",
+        "heat": "string",
+        "direction": "string"
+      }
+    ],
+    "domain_summary": "string",
+    "trend_insights": "string"
+  },
+  "example_response": {
+    "ideas": [
+      {
+        "title": "sample string",
+        "angle": "sample string",
+        "heat": "sample string",
+        "direction": "sample string"
+      }
+    ],
+    "domain_summary": "sample string",
+    "trend_insights": "sample string"
+  }
+}

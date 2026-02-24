@@ -1,0 +1,19 @@
+{
+  "agent_name": "Idea Generator Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "ideas": {
+      "type": "array",
+      "items": {
+        "title": "string",
+        "angle": "string",
+        "heat": "string",
+        "direction": "string"
+      }
+    },
+    "domain_summary": "string",
+    "trend_insights": "string"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "agents": {
+    "idea_generator": {
+      "agent_id": "699d4f6141645707cdaec53e",
+      "name": "Idea Generator Agent",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    },
+    "script_writer": {
+      "agent_id": "699d4f622404f4569017eb26",
+      "name": "Script Writer Agent",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    "publish_scheduler": {
+      "agent_id": "699d4f62297c32c1e1fbc950",
+      "name": "Publish Scheduler Agent",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    }
+  },
+  "schedule": {
+    "publish_scheduler": {
+      "schedule_id": "699d4f6b399dfadeac38efeb",
+      "agent_id": "699d4f62297c32c1e1fbc950",
+      "cron_expression": "0 9 * * *",
+      "timezone": "Asia/Shanghai",
+      "is_active": false
+    }
+  }
+}

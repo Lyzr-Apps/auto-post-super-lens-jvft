@@ -1,0 +1,34 @@
+{
+  "agent_name": "Publish Scheduler Agent",
+  "agent_id": "699d4f62297c32c1e1fbc950",
+  "description": "Compiles approved content (title, script, description, tags) into a structured publish-ready content package at the scheduled time",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "final_title": "string",
+    "formatted_script": "string",
+    "publish_description": "string",
+    "final_tags": [
+      "string"
+    ],
+    "checklist": [
+      "string"
+    ],
+    "content_summary": "string",
+    "publish_status": "string"
+  },
+  "example_response": {
+    "final_title": "sample string",
+    "formatted_script": "sample string",
+    "publish_description": "sample string",
+    "final_tags": [
+      "sample string"
+    ],
+    "checklist": [
+      "sample string"
+    ],
+    "content_summary": "sample string",
+    "publish_status": "sample string"
+  }
+}

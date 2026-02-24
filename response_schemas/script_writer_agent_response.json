@@ -1,0 +1,44 @@
+{
+  "agent_name": "Script Writer Agent",
+  "agent_id": "699d4f622404f4569017eb26",
+  "description": "Generates complete video scripts including opening, body, closing, multiple title options, description copy, and recommended tags based on a selected content idea",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "titles": [
+      {
+        "text": "string",
+        "style": "string"
+      }
+    ],
+    "script": {
+      "opening": "string",
+      "body": "string",
+      "closing": "string"
+    },
+    "description": "string",
+    "tags": [
+      "string"
+    ],
+    "estimated_duration": "string"
+  },
+  "example_response": {
+    "titles": [
+      {
+        "text": "sample string",
+        "style": "sample string"
+      }
+    ],
+    "script": {
+      "opening": "sample string",
+      "body": "sample string",
+      "closing": "sample string"
+    },
+    "description": "sample string",
+    "tags": [
+      "sample string"
+    ],
+    "estimated_duration": "sample string"
+  }
+}
